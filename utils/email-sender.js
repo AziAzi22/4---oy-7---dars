@@ -5,10 +5,10 @@ const sendMessage = async (email, code) => {
     const transporter = nodemailer.createTransport({
       host: "smtp.gmail.com",
       port: 465,
-      secure: true, // использовать SSL
+      secure: true,
       auth: {
         user: "aziazi22t@gmail.com",
-        pass: "cfybrkirkdxpckaw", // App Password БЕЗ пробелов
+        pass: "cfybrkirkdxpckaw",
       },
     });
 
